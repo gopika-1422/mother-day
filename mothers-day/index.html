@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Mother's Day Amma ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Sacramento&display=swap" rel="stylesheet">
+</head>
+<body class="light-theme">
+
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div id="loadingScreen" class="loading-screen">
+    <div class="loading-heart">❤️</div>
+    <p class="loading-text">Preparing something special for Amma ❤️</p>
+    <div class="loading-petals">
+      <span>🌸</span><span>🌺</span><span>🌹</span><span>🌸</span><span>🌺</span>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">Amma ❤️</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#videos">Videos</a></li>
+      <li><a href="#letter">Letter</a></li>
+      <li><a href="#timeline">Journey</a></li>
+    </ul>
+    <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
+    <div class="nav-hamburger" id="navHamburger">☰</div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <!-- Background: place your image/video in /images or /videos named hero-bg.jpg or hero-bg.mp4 -->
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <!-- Uncomment the video below if you have a hero video: -->
+      <!--
+      <video autoplay muted loop playsinline class="hero-video">
+        <source src="videos/hero-bg.mp4" type="video/mp4">
+      </video>
+      -->
+      <!-- Uncomment the image below if you have a hero photo: -->
+      <!--
+      <img src="images/hero-bg.jpg" alt="Hero" class="hero-img" />
+      -->
+    </div>
+
+    <!-- Floating Hearts -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <div class="hero-content reveal">
+      <p class="hero-pre">For my dearest</p>
+      <h1 class="hero-title">Happy Mother's Day<br><span class="hero-amma">Amma ❤️</span></h1>
+      <p class="hero-subtitle">Every moment with you became my favorite memory.</p>
+      <a href="#about" class="hero-btn glow-btn">For My Mom ✨</a>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <span>scroll</span>
+      <div class="scroll-arrow">↓</div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT / QUOTES SECTION ===== -->
+  <section class="about" id="about">
+    <div class="section-header reveal">
+      <h2>About My <span class="accent">Mother</span></h2>
+      <p class="section-sub">Words that live in my heart forever</p>
+    </div>
+
+    <div class="quotes-grid">
+      <div class="quote-card glass reveal">
+        <div class="quote-icon">🌸</div>
+        <p>"A mother's love is the purest form of magic."</p>
+      </div>
+      <div class="quote-card glass reveal">
+        <div class="quote-icon">💐</div>
+        <p>"Behind every strong daughter is an even stronger mother."</p>
+      </div>
+      <div class="quote-card glass reveal">
+        <div class="quote-icon">🏡</div>
+        <p>"You are my safe place forever."</p>
+      </div>
+      <div class="quote-card glass reveal">
+        <div class="quote-icon">✨</div>
+        <p>"Everything beautiful in my life started with you."</p>
+      </div>
+      <div class="quote-card glass reveal">
+        <div class="quote-icon">💪</div>
+        <p>"You gave me strength when I had none."</p>
+      </div>
+      <div class="quote-card glass reveal">
+        <div class="quote-icon">🤗</div>
+        <p>"Your hugs feel safer than home."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MEMORY GALLERY ===== -->
+  <section class="gallery-section" id="gallery">
+    <div class="section-header reveal">
+      <h2>Memory <span class="accent">Gallery</span></h2>
+      <p class="section-sub">Our precious moments together</p>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- Photos are loaded from /images folder via script.js -->
+      <!-- Add your photos to the /images folder and list them in script.js -->
+      <!-- Demo placeholder cards shown below; they will be replaced when photos load -->
+      <div class="gallery-placeholder reveal">
+        <div class="placeholder-inner">
+          <span class="placeholder-icon">📷</span>
+          <p>Add your photos to the <strong>/images</strong> folder</p>
+          <p class="placeholder-hint">See README.md for instructions</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FULLSCREEN PHOTO MODAL ===== -->
+  <div class="photo-modal" id="photoModal">
+    <button class="modal-close" id="photoModalClose">✕</button>
+    <img src="" alt="" id="photoModalImg" />
+    <p id="photoModalCaption"></p>
+  </div>
+
+  <!-- ===== VIDEO MEMORIES ===== -->
+  <section class="videos-section" id="videos">
+    <div class="section-header reveal">
+      <h2>Video <span class="accent">Memories</span></h2>
+      <p class="section-sub">Moments that move us</p>
+    </div>
+
+    <div class="videos-grid" id="videosGrid">
+      <!-- Videos are loaded from /videos folder via script.js -->
+      <div class="gallery-placeholder reveal">
+        <div class="placeholder-inner">
+          <span class="placeholder-icon">🎬</span>
+          <p>Add your videos to the <strong>/videos</strong> folder</p>
+          <p class="placeholder-hint">See README.md for instructions</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VIDEO MODAL ===== -->
+  <div class="video-modal" id="videoModal">
+    <button class="modal-close" id="videoModalClose">✕</button>
+    <video id="videoModalPlayer" controls></video>
+    <p id="videoModalCaption"></p>
+  </div>
+
+  <!-- ===== REASONS I LOVE YOU (FLIP CARDS) ===== -->
+  <section class="reasons-section" id="reasons">
+    <div class="section-header reveal">
+      <h2>Reasons I <span class="accent">Love You</span></h2>
+      <p class="section-sub">Hover the cards to reveal my heart ✨</p>
+    </div>
+
+    <div class="flip-cards-grid">
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-front glass">
+            <span class="flip-number">01</span>
+            <span class="flip-icon">🌟</span>
+          </div>
+          <div class="flip-back glass">
+            <p>"You sacrificed silently for our happiness."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-front glass">
+            <span class="flip-number">02</span>
+            <span class="flip-icon">💪</span>
+          </div>
+          <div class="flip-back glass">
+            <p>"You stayed strong during the hardest times."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-front glass">
+            <span class="flip-number">03</span>
+            <span class="flip-icon">💖</span>
+          </div>
+          <div class="flip-back glass">
+            <p>"You loved me unconditionally, always."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-front glass">
+            <span class="flip-number">04</span>
+            <span class="flip-icon">🌸</span>
+          </div>
+          <div class="flip-back glass">
+            <p>"You taught me kindness and courage."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-front glass">
+            <span class="flip-number">05</span>
+            <span class="flip-icon">🏠</span>
+          </div>
+          <div class="flip-back glass">
+            <p>"You made our home feel like heaven."</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card reveal">
+        <div class="flip-inner">
+          <div class="flip-front glass">
+            <span class="flip-number">06</span>
+            <span class="flip-icon">🌺</span>
+          </div>
+          <div class="flip-back glass">
+            <p>"You are my forever inspiration, Amma."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LETTER TO AMMA ===== -->
+  <section class="letter-section" id="letter">
+    <div class="letter-bg"></div>
+    <div class="letter-wrapper reveal">
+      <div class="letter-paper">
+        <div class="letter-header">
+          <span class="letter-date">Mother's Day, 2025</span>
+          <h3>My dearest Amma,</h3>
+        </div>
+        <div class="letter-body" id="letterBody">
+          <!-- Text typed by JS -->
+        </div>
+        <div class="letter-footer">
+          <p>With all my love, forever and always,</p>
+          <p class="letter-sign">Gopika 💖</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MUSIC PLAYER ===== -->
+  <section class="music-section" id="music">
+    <div class="section-header reveal">
+      <h2>Our <span class="accent">Melody</span></h2>
+      <p class="section-sub">Press play and let it touch your heart</p>
+    </div>
+
+    <div class="music-player glass reveal">
+      <div class="music-vinyl" id="musicVinyl">🎵</div>
+      <div class="music-info">
+        <p class="music-title" id="musicTitle">No music loaded yet</p>
+        <p class="music-hint">Add audio files to the /music folder and list them in script.js</p>
+      </div>
+      <div class="music-controls">
+        <button class="music-btn" id="prevBtn">⏮</button>
+        <button class="music-btn play-btn" id="playBtn">▶</button>
+        <button class="music-btn" id="nextBtn">⏭</button>
+      </div>
+      <div class="music-progress-wrap">
+        <span id="musicCurrent">0:00</span>
+        <input type="range" class="music-progress" id="musicProgress" value="0" min="0" max="100" step="0.1">
+        <span id="musicDuration">0:00</span>
+      </div>
+      <audio id="audioPlayer"></audio>
+    </div>
+  </section>
+
+  <!-- ===== TIMELINE ===== -->
+  <section class="timeline-section" id="timeline">
+    <div class="section-header reveal">
+      <h2>Our <span class="accent">Journey</span></h2>
+      <p class="section-sub">Every chapter written with love</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item reveal left">
+        <div class="timeline-dot">🌱</div>
+        <div class="timeline-card glass">
+          <h4>Childhood</h4>
+          <p class="timeline-year">The Early Years</p>
+          <p>Every story begins with a mother's love. You held my hand through my very first steps.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal right">
+        <div class="timeline-dot">📚</div>
+        <div class="timeline-card glass">
+          <h4>School Days</h4>
+          <p class="timeline-year">Growing Up</p>
+          <p>You woke up early every morning just to send me off with a warm meal and a warm smile.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal left">
+        <div class="timeline-dot">🌺</div>
+        <div class="timeline-card glass">
+          <h4>Teenage Years</h4>
+          <p class="timeline-year">Becoming Me</p>
+          <p>Through every storm, you were my anchor. You never gave up on me, ever.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal right">
+        <div class="timeline-dot">💫</div>
+        <div class="timeline-card glass">
+          <h4>Today</h4>
+          <p class="timeline-year">Forever Grateful</p>
+          <p>Because of you, I know what strength, grace, and pure love truly look like.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL EMOTIONAL SECTION ===== -->
+  <section class="final-section" id="final">
+    <div class="final-petals" id="finalPetals"></div>
+    <div class="final-content reveal">
+      <h2 class="final-title">Forever & Always</h2>
+      <p class="final-sub">No distance, no time, no words could ever measure how much you mean to me.</p>
+      <button class="love-btn glow-btn" id="loveBtn">I Love You Amma ❤️</button>
+      <div class="heart-burst" id="heartBurst"></div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-hearts">🌸 💖 🌸 💖 🌸</div>
+    <p>Made with endless love by your daughter <strong>Gopika 💖</strong></p>
+    <p class="footer-year">Mother's Day 2025</p>
+  </footer>
+
+  <!-- Floating particles canvas -->
+  <canvas id="particlesCanvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
